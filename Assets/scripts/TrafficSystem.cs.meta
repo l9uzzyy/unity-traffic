@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 58bcafb3e5f708c4a8ff99f5131ecca8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - carPrefab: {fileID: 1694963165730945255, guid: 874b6b4af21296643aad5435e48de04b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
